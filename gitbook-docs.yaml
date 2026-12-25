@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Crick's OS Learning Note
+  structure:
+    - type: space
+      key: space-notes
+      title: Crick's OS Learning Note
+      path: notes
+      default: true
+      content:
+        directory: ./src

@@ -106,7 +106,7 @@ fn main(bootinfo: &'static mut BootInfo) -> ! {
 
 预期结果：程序会因为栈溢出触发无限重启循环。就像这样：
 
-![](assets/cpt1_double_fault/202612358220250%201.gif)
+![](assets/cpt1_double_fault/202612358220250-1.gif)
 
 ### 内核栈溢出分析
 
