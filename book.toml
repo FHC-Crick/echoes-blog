@@ -1,0 +1,7 @@
+[book]
+title = "Crick's OS Learning Note"
+authors = ["fuhongchen"]
+language = "en"
+
+[output.html]
+site-url = "/echoes-blog/"
